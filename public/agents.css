@@ -1,0 +1,134 @@
+/* ---- Agent Creator ---- */
+.agent-creator {
+  padding: 24px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+.agent-creator h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+.form-group {
+  margin-bottom: 18px;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: #aaa;
+}
+.form-group input[type="text"],
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  background: #16213e;
+  border: 1px solid #0f3460;
+  border-radius: 8px;
+  color: #e0e0e0;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #1a508b;
+}
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 6px;
+}
+.tool-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: #16213e;
+  border: 1px solid #0f3460;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.tool-checkbox:hover {
+  border-color: #1a508b;
+}
+.tool-checkbox input[type="checkbox"] {
+  accent-color: #e94560;
+}
+.hint {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #666;
+}
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+.btn-cancel {
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid #0f3460;
+  border-radius: 8px;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn-save {
+  padding: 10px 20px;
+  background: #e94560;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn-save:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ---- Agent Picker in Sidebar ---- */
+.agent-section {
+  padding: 8px;
+  border-bottom: 1px solid #0f3460;
+}
+.agent-section-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: #666;
+  padding: 4px 12px;
+  margin-bottom: 4px;
+}
+.agent-select {
+  width: 100%;
+  padding: 8px 10px;
+  background: #16213e;
+  border: 1px solid #0f3460;
+  border-radius: 6px;
+  color: #e0e0e0;
+  font-size: 13px;
+  outline: none;
+  margin-bottom: 4px;
+}
+.agent-select:focus {
+  border-color: #1a508b;
+}
+.create-agent-link {
+  display: block;
+  padding: 6px 12px;
+  font-size: 12px;
+  color: #1a508b;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+.create-agent-link:hover {
+  color: #e94560;
+}

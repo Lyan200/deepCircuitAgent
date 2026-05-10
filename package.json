@@ -1,0 +1,32 @@
+{
+  "name": "langsmithfoo",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build:client": "esbuild src/client/index.tsx --bundle --outfile=public/app.js --jsx=automatic",
+    "dev:server": "tsx --env-file=.env src/server.ts",
+    "dev": "npm run build:client && npm run dev:server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@langchain/deepseek": "^1.0.25",
+    "deepagents": "^1.10.0",
+    "express": "^5.2.1",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/uuid": "^10.0.0",
+    "esbuild": "^0.28.0",
+    "tsx": "^4.21.0"
+  }
+}
